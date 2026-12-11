@@ -1,0 +1,16 @@
+C:\Users\BEN\Desktop\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\bin\Debug\net10.0\ConsoleAppArrayAssignment.exe
+C:\Users\BEN\Desktop\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\bin\Debug\net10.0\ConsoleAppArrayAssignment.deps.json
+C:\Users\BEN\Desktop\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\bin\Debug\net10.0\ConsoleAppArrayAssignment.runtimeconfig.json
+C:\Users\BEN\Desktop\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\bin\Debug\net10.0\ConsoleAppArrayAssignment.runtimeconfig.dev.json
+C:\Users\BEN\Desktop\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\bin\Debug\net10.0\ConsoleAppArrayAssignment.dll
+C:\Users\BEN\Desktop\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\bin\Debug\net10.0\ConsoleAppArrayAssignment.pdb
+C:\Users\BEN\Desktop\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\obj\Debug\net10.0\ConsoleAppArrayAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BEN\Desktop\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\obj\Debug\net10.0\ConsoleAppArrayAssignment.AssemblyInfoInputs.cache
+C:\Users\BEN\Desktop\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\obj\Debug\net10.0\ConsoleAppArrayAssignment.AssemblyInfo.cs
+C:\Users\BEN\Desktop\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\obj\Debug\net10.0\ConsoleAppArrayAssignment.csproj.CoreCompileInputs.cache
+C:\Users\BEN\Desktop\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\obj\Debug\net10.0\ConsoleAppArrayAssignment.dll
+C:\Users\BEN\Desktop\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\obj\Debug\net10.0\refint\ConsoleAppArrayAssignment.dll
+C:\Users\BEN\Desktop\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\obj\Debug\net10.0\ConsoleAppArrayAssignment.pdb
+C:\Users\BEN\Desktop\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\obj\Debug\net10.0\ConsoleAppArrayAssignment.genruntimeconfig.cache
+C:\Users\BEN\Desktop\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\obj\Debug\net10.0\ref\ConsoleAppArrayAssignment.dll
+C:\Users\BEN\Desktop\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\ConsoleAppArrayAssignment\obj\Debug\net10.0\ConsoleA.E88EE36C.Up2Date
